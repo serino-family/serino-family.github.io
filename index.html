@@ -27,7 +27,16 @@ h1,h2,h3{font-family:"Shippori Mincho",serif;line-height:1.35}h1{font-size:clamp
 .daily{display:grid;grid-template-columns:1.25fr .75fr;gap:22px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:0 16px 42px rgba(122,72,35,.07)}
 .panel h2{font-size:2rem;margin:4px 0 10px}.panel p{color:#5f4a3d}.news{list-style:none;padding:0;margin:14px 0 0}.news li{display:flex;gap:18px;padding:13px 0;border-top:1px solid var(--line)}.news time{color:var(--dark);font-weight:700;white-space:nowrap}
 footer{border-top:1px solid var(--line);margin-top:44px}.footer{max-width:1180px;margin:auto;padding:28px 22px;display:flex;justify-content:space-between;color:var(--muted);font-size:.92rem}
-@media(max-width:860px){.nav{display:none}.hero{grid-template-columns:1fr;padding-top:42px}.today{left:14px}.cards,.daily{grid-template-columns:1fr}.footer{flex-direction:column;gap:6px}}
+@media(max-width:860px){
+.nav{display:none}.header-inner{padding:12px 18px}.logo strong{font-size:1.35rem}
+.hero{grid-template-columns:1fr;padding:0 0 38px;gap:0}
+.visual{order:-1}.visual img{aspect-ratio:4/5;object-position:50% 32%;border-radius:0 0 36px 36px;box-shadow:0 22px 48px rgba(122,72,35,.16)}
+.today{left:18px;right:18px;bottom:-26px;max-width:none;padding:12px 18px}
+.hero>div:first-of-type{padding:52px 22px 0}
+h1{font-size:2.55rem;margin:16px 0 12px}.lead{font-size:1.05rem}
+.actions{gap:10px}.button{flex:1;justify-content:center;padding:12px 10px}
+.section{padding:44px 18px}.cards,.daily{grid-template-columns:1fr;gap:16px}.card img{aspect-ratio:4/3}
+.footer{flex-direction:column;gap:6px}}
 </style></head><body>
 <header class="header"><div class="header-inner">
 <a class="logo" href="#"><span class="mark">⌂</span><span><strong>芹野家</strong><small>Serino Family</small></span></a>
